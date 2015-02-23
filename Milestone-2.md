@@ -1,4 +1,4 @@
-Task : Setting up city area cards Priority : High
+Task : Setting up city area cards Priority : High       
 Status :        
 Task : Setting up 48 green bordered player cards Priority : High    
 Status :     
