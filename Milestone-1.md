@@ -9,7 +9,7 @@ Task : Represent which areas are adjacent to each other Priority : High
 Status :       
 
 Responsible Members:   
-Mahdiye Nikraftar
+Mahdiye Nikraftar  
 Salameh
 
 Deadline : 
