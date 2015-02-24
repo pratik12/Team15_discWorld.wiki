@@ -1,5 +1,8 @@
 Task : Setting up winning conditions for every player. Priority : High  
-Status :        
+Status : design is compeleted, factory pattern is used, LordVetinari's method is written completely
+to do: rename winning_condition to personalityCardType    
+to do:use enumerated type for personalityCardTypes         
+       
 Task : Setting up random event cards Priority : High  
 Status :        
 Task : Represent which areas are adjacent to each other Priority : High  
