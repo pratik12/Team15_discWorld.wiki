@@ -1,5 +1,6 @@
 Task : Setting up winning conditions for every player. Priority : High  
-Status : design is compeleted, factory pattern is used, LordVetinari's method is in progress         
+Status : design is compeleted, factory pattern is used, LordVetinari's method is in progress   
+private int playerLoan; is added to player                
 to do: rename winning_condition to personalityCardType    
 to do:use enumerated type for personalityCardTypes         
        
