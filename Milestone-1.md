@@ -10,7 +10,7 @@ Comment : You are doing a good job and its really good to see that everythign is
 Task : Setting up random event cards Priority : High  
 Status :        
 Task : Represent which areas are adjacent to each other Priority : High  
-Status :       
+Status : It can be done just by changing variable area_details in BoardGame.java for example for first area we have to add "2:3:12"       
 
 Responsible Members:   
 MAHDIYE NIKRAFTAR  
