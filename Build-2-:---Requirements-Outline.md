@@ -6,7 +6,7 @@ Task : Represent which areas are adjacent to each other Priority : HIGH
 Task : Setting up city area cards Priority : HIGH
 Task : Setting up 48 green bordered player cards Priority : HIGH  
 Task : Setting up 53 brown bordered player cards Priority : LOW (CAN BE LEFT FOR BUILD 3)  
---------------------------------------------------------------------------------------------  
+ 
 Task : Setting up rules for Trouble Markers   
 Task : Setting up rules for Building   
 Task : Setting up rules for Demon Pieces   
