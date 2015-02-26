@@ -5,7 +5,7 @@ to do: rename winning_condition to personalityCardType
 to do:use enumerated type for personalityCardTypes     
 to do: are we able to reach number of minions and buildings in each area by its color?                   
 
-Comment : Mahdiye, you dont need to implement the personality card details into functions right now at this stage. We have to do it but not right now. But if you are doing it to test the new design then its alright.
+Comment : You are doing a good job and its really good to see that everythign is going on track until now. I suggest that Mahdiye, you dont need to implement the personality card details into functions right now at this stage. We have to do it but not right now. But if you are doing it to test the new design then its alright.            
        
 Task : Setting up random event cards Priority : High  
 Status :        
