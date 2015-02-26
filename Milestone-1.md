@@ -13,8 +13,8 @@ Task : Represent which areas are adjacent to each other Priority : High
 Status :       
 
 Responsible Members:   
-Mahdiye Nikraftar  
-Salameh
+MAHDIYE NIKRAFTAR  
+SALAMEH ABDOLLAHI
 
 Deadline : 
 Thursday 26 Feb 2015.
