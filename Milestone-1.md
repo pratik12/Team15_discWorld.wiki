@@ -8,7 +8,7 @@ to do: are we able to reach number of minions and buildings in each area by its 
 Comment : You are doing a good job and its really good to see that everythign is going on track until now. I suggest that Mahdiye, you dont need to implement the personality card details into functions right now at this stage. We have to do it but not right now. But if you are doing it to test the new design then its alright.            
        
 Task : Setting up random event cards Priority : High         
-Status : Almost 6 event have been implemented.        
+Status : Almost all event have been implemented.        
 Task : Represent which areas are adjacent to each other Priority : High  
 Status : It can be done just by changing variable area_details in BoardGame.java for example for first area we have to add "2:3:12"       
 
