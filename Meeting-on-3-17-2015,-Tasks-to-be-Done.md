@@ -8,8 +8,8 @@ Decisions Made:
       •	Testing and Fixing the Bugs	Salameh	      Sun, 22/3, 10:00 PM  	
 3	Green Playing Cards:  
       •	Testing and Fixing the Bugs	Sanchit	      Sun, 22/3  	
-4	Interrupt Card  	        Pratik	      Thursday  19/3          
+4	Interrupt Card  	        Pratik	      Saturday  21/3          
 5	City Area Cards	                Sanchit	      Sat, 21/3  	
 6	Test Cases	                Mahdiye	      Next Week	  
-7       Loading the Game State	         Pratik	      Saving feature is not required. This is not required to be implemented.                                                                                                   	  
+7       Loading the Game State	         Pratik          Completed                               	  
 				
